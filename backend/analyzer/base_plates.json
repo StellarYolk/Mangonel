@@ -1,0 +1,67 @@
+{
+  "version": "test-1",
+  "positions": {
+    "ai_engineer": {
+      "label": "AI Engineer",
+      "compulsory": [
+        {"label": "Python", "kind": "language", "any_of": ["python"]},
+        {"label": "LLM APIs or models", "kind": "tool", "any_of": ["openai_api", "anthropic_api", "gemini_api", "groq_api", "hugging_face"]},
+        {"label": "LLM framework", "kind": "tool", "any_of": ["langchain", "langgraph", "llamaindex"]},
+        {"label": "Retrieval-augmented generation", "kind": "skill", "any_of": ["rag"]},
+        {"label": "Machine learning framework", "kind": "tool", "any_of": ["pytorch", "tensorflow", "scikit_learn"]}
+      ],
+      "optional": [
+        {"label": "Vector database", "kind": "tool", "any_of": ["pinecone", "faiss", "chroma", "qdrant", "weaviate", "pgvector"]},
+        {"label": "API framework", "kind": "tool", "any_of": ["fastapi", "flask", "django"]},
+        {"label": "AI agents", "kind": "skill", "any_of": ["ai_agents"]},
+        {"label": "Fine-tuning", "kind": "skill", "any_of": ["fine_tuning"]},
+        {"label": "LLM evaluation", "kind": "skill", "any_of": ["llm_evaluation"]},
+        {"label": "Database", "kind": "tool", "any_of": ["sql", "postgresql", "mysql", "mongodb"]},
+        {"label": "Containers", "kind": "tool", "any_of": ["docker", "kubernetes"]},
+        {"label": "Cloud platform", "kind": "tool", "any_of": ["aws", "gcp", "azure"]},
+        {"label": "Experiment tracking", "kind": "tool", "any_of": ["mlflow", "wandb"]},
+        {"label": "Version control", "kind": "tool", "any_of": ["git"]}
+      ]
+    },
+    "software_engineer": {
+      "label": "Software Engineer",
+      "compulsory": [
+        {"label": "Programming language", "kind": "language", "any_of": ["python", "java", "javascript", "typescript", "cpp", "csharp", "go", "rust", "kotlin"]},
+        {"label": "Data structures and algorithms", "kind": "skill", "any_of": ["dsa"]},
+        {"label": "Application framework", "kind": "tool", "any_of": ["fastapi", "flask", "django", "spring_boot", "nodejs", "express", "react", "nextjs", "angular", "vue"]},
+        {"label": "Database", "kind": "tool", "any_of": ["sql", "postgresql", "mysql", "mongodb"]},
+        {"label": "Version control", "kind": "tool", "any_of": ["git"]}
+      ],
+      "optional": [
+        {"label": "REST APIs", "kind": "skill", "any_of": ["rest_api"]},
+        {"label": "Testing", "kind": "skill", "any_of": ["unit_testing", "pytest", "junit", "jest"]},
+        {"label": "CI/CD", "kind": "skill", "any_of": ["ci_cd", "github_actions", "jenkins"]},
+        {"label": "Containers", "kind": "tool", "any_of": ["docker", "kubernetes"]},
+        {"label": "Cloud platform", "kind": "tool", "any_of": ["aws", "gcp", "azure"]},
+        {"label": "Linux", "kind": "tool", "any_of": ["linux"]},
+        {"label": "Cache or message queue", "kind": "tool", "any_of": ["redis", "kafka", "rabbitmq"]},
+        {"label": "System design", "kind": "skill", "any_of": ["system_design"]}
+      ]
+    },
+    "marketing_intern": {
+      "label": "Marketing Intern",
+      "compulsory": [
+        {"label": "Social media marketing", "kind": "skill", "any_of": ["social_media_marketing"]},
+        {"label": "Content creation", "kind": "skill", "any_of": ["content_creation", "copywriting"]},
+        {"label": "Design tool", "kind": "tool", "any_of": ["canva", "figma", "photoshop", "illustrator"]},
+        {"label": "Spreadsheets", "kind": "tool", "any_of": ["excel", "google_sheets"]}
+      ],
+      "optional": [
+        {"label": "SEO", "kind": "skill", "any_of": ["seo"]},
+        {"label": "Web analytics", "kind": "tool", "any_of": ["google_analytics", "google_search_console"]},
+        {"label": "Email marketing", "kind": "skill", "any_of": ["email_marketing", "mailchimp"]},
+        {"label": "Paid ads", "kind": "tool", "any_of": ["google_ads", "meta_ads"]},
+        {"label": "Market research", "kind": "skill", "any_of": ["market_research"]},
+        {"label": "Campaign management", "kind": "skill", "any_of": ["campaign_management"]},
+        {"label": "Video editing", "kind": "skill", "any_of": ["video_editing", "premiere_pro", "capcut"]},
+        {"label": "CRM", "kind": "tool", "any_of": ["hubspot", "salesforce"]},
+        {"label": "Website builder", "kind": "tool", "any_of": ["wordpress"]}
+      ]
+    }
+  }
+}
