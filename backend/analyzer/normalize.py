@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 
-_TABLE = json.loads(("aliases.json").read_text(encoding="utf-8"))
+_TABLE = json.loads((Path(__file__).parent / ("aliases.json")).read_text(encoding="utf-8"))
 ALIAS_VERSION = _TABLE["version"]
 
 def _clean(name: str) -> str:
